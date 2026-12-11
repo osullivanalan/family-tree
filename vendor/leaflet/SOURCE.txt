@@ -1,0 +1,4 @@
+Leaflet 1.9.4 (https://leafletjs.com), BSD 2-Clause licence (see LICENSE).
+Files copied unchanged from the npm package leaflet@1.9.4 (dist/), except that the
+sourceMappingURL comment is removed from leaflet.js because the .map file is not shipped.
+Vendored so the map works with no CDN: the site, the service worker and the single file carry it.
